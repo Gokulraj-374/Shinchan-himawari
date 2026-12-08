@@ -24,7 +24,7 @@ Or serve it locally (byte ranges included, so videos can seek):
 node video-tools/serve.mjs
 ```
 
-Then visit http://127.0.0.1:5173.
+Then visit https://gokulraj-shinchan-himawari.vercel.app/.
 
 ## Structure
 
